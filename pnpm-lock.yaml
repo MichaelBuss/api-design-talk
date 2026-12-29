@@ -9,21 +9,21 @@ importers:
   .:
     dependencies:
       '@speechdeck/core':
-        specifier: jsr:^0.0.1
-        version: '@jsr/speechdeck__core@0.0.1'
+        specifier: ^0.0.2
+        version: 0.0.2
       '@speechdeck/solid':
-        specifier: jsr:^0.0.1
-        version: '@jsr/speechdeck__solid@0.0.1'
+        specifier: ^0.0.2
+        version: 0.0.2(solid-js@1.9.15)
       '@speechdeck/themes':
-        specifier: jsr:^0.0.1
-        version: '@jsr/speechdeck__themes@0.0.1'
+        specifier: ^0.0.2
+        version: 0.0.2
       solid-js:
         specifier: ^1.9.15
         version: 1.9.15
     devDependencies:
       '@speechdeck/vite':
-        specifier: jsr:^0.0.1
-        version: '@jsr/speechdeck__vite@0.0.1(@types/node@26.4.1)'
+        specifier: ^0.0.2
+        version: 0.0.2(vite@8.2.2(@types/node@26.4.1))
       '@types/node':
         specifier: ^26.4.1
         version: 26.4.1
@@ -35,18 +35,6 @@ importers:
         version: 8.2.2(@types/node@26.4.1)
 
 packages:
-
-  '@jsr/speechdeck__core@0.0.1':
-    resolution: {integrity: sha512-ObBmMAEF37KeCTHFa+LsWAfBRtH2HM4iLdOjYaWxFPLuUT9jW34RhUNiv9ULjv7CbxLsTL+T1EAP5awWF9d87A==, tarball: https://npm.jsr.io/~/11/@jsr/speechdeck__core/0.0.1.tgz}
-
-  '@jsr/speechdeck__solid@0.0.1':
-    resolution: {integrity: sha512-1c0rAddjoBOa3B4viH3A+MIbjCMAwTHOqbbXjEiJRvUtlY0Tk6r9q1f7ucEG8wuI4v8ydj6zJ3YpRVTeikeitg==, tarball: https://npm.jsr.io/~/11/@jsr/speechdeck__solid/0.0.1.tgz}
-
-  '@jsr/speechdeck__themes@0.0.1':
-    resolution: {integrity: sha512-nwXKz3EFFxxNTEypQDCqcZWsPGHym/TSNV9HOHlzW0luWC3TgbZIQQxf7LUffYNiaxCbUnYGehSScWiHzvHjeA==, tarball: https://npm.jsr.io/~/11/@jsr/speechdeck__themes/0.0.1.tgz}
-
-  '@jsr/speechdeck__vite@0.0.1':
-    resolution: {integrity: sha512-eQy2RdFhk/ii8x6iU2KaqzoGCnie9YUit3KQG2XaZOi8ZTpxSWTP95Fel140NtQkvH5w5p0tiTbA+VUqKOpZrA==, tarball: https://npm.jsr.io/~/11/@jsr/speechdeck__vite/0.0.1.tgz}
 
   '@oxc-project/types@0.148.0':
     resolution: {integrity: sha512-Nm4s/jB+4FpFsPhWGEC4h7rzksesmtnMXomo6rCMcg/b8zLQuOziRgkCS1fxDCXOlJB/6Q8oABOZ/OP6RIPj9A==}
@@ -170,6 +158,22 @@ packages:
 
   '@shikijs/vscode-textmate@10.0.2':
     resolution: {integrity: sha512-83yeghZ2xxin3Nj8z1NMd/NCuca+gsYXswywDy5bHvwlWL8tpTQmzGeUuHd9FC3E/SBEMvzJRwWEOz5gGes9Qg==}
+
+  '@speechdeck/core@0.0.2':
+    resolution: {integrity: sha512-EVrphecNKPCgv3Iv8QtDn42Ss/cA2cDoB7uxqO0mSm22d3N1wKE+HCYWjh+b02WSWarvVXYyU2B3M+MzJTUPEQ==}
+
+  '@speechdeck/solid@0.0.2':
+    resolution: {integrity: sha512-wdmFQ44uGNrrslIkoWveiyfvm1AOfLUBrDpjFUpv7TvH7hprGGY49UNJkN9UYlBB6Nr9RK42N1yp0AfJ52XNtA==}
+    peerDependencies:
+      solid-js: ^1.9.0
+
+  '@speechdeck/themes@0.0.2':
+    resolution: {integrity: sha512-bhe7cTj4gt4W5W2DFJ4w++HZylUrBRWJyJ46SOdzQw1rEIKfOC8cmhDkQteuDCsAwQ/eZUyNcCsB3ym96O2XDQ==}
+
+  '@speechdeck/vite@0.0.2':
+    resolution: {integrity: sha512-OdB1IiQMKAkUoDtRLSJhTmqUtZ6V1bRfOymyZd66LM6xpuIWUDMicAv+Su46K6LH3E7meJ643zbF2c+R67YYIg==}
+    peerDependencies:
+      vite: ^8.0.0
 
   '@types/hast@3.0.5':
     resolution: {integrity: sha512-rp/ezSWaD1m44dPKICGhiskI13nVr7qTloFwDa/IYkhhf5nzwP+zIQcIJh3WIFSBOy/H1PzB40jPjMDksN4F+g==}
@@ -596,34 +600,6 @@ packages:
 
 snapshots:
 
-  '@jsr/speechdeck__core@0.0.1': {}
-
-  '@jsr/speechdeck__solid@0.0.1':
-    dependencies:
-      '@jsr/speechdeck__core': 0.0.1
-      solid-js: 1.9.15
-
-  '@jsr/speechdeck__themes@0.0.1': {}
-
-  '@jsr/speechdeck__vite@0.0.1(@types/node@26.4.1)':
-    dependencies:
-      '@jsr/speechdeck__core': 0.0.1
-      shiki: 3.23.0
-      vite: 8.2.2(@types/node@26.4.1)
-    transitivePeerDependencies:
-      - '@types/node'
-      - '@vitejs/devtools'
-      - esbuild
-      - jiti
-      - less
-      - sass
-      - sass-embedded
-      - stylus
-      - sugarss
-      - terser
-      - tsx
-      - yaml
-
   '@oxc-project/types@0.148.0': {}
 
   '@rolldown/binding-android-arm-eabi@1.2.7':
@@ -705,6 +681,21 @@ snapshots:
       '@types/hast': 3.0.5
 
   '@shikijs/vscode-textmate@10.0.2': {}
+
+  '@speechdeck/core@0.0.2': {}
+
+  '@speechdeck/solid@0.0.2(solid-js@1.9.15)':
+    dependencies:
+      '@speechdeck/core': 0.0.2
+      solid-js: 1.9.15
+
+  '@speechdeck/themes@0.0.2': {}
+
+  '@speechdeck/vite@0.0.2(vite@8.2.2(@types/node@26.4.1))':
+    dependencies:
+      '@speechdeck/core': 0.0.2
+      shiki: 3.23.0
+      vite: 8.2.2(@types/node@26.4.1)
 
   '@types/hast@3.0.5':
     dependencies:

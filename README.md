@@ -32,9 +32,14 @@ This repo was scaffolded with `@speechdeck/create@0.0.1`, the first published ve
 four changes were needed to get it to run. Each links to the upstream issue; when one is
 fixed the local change can go.
 
-1. **JSR dependency specifiers.** The scaffold pinned `@speechdeck/*` to `"0.0.0"`, a bare
-   npm range for packages that exist only on JSR, so `pnpm install` 404'd. Changed to
-   `jsr:^0.0.1`. ([#80](https://github.com/MichaelBuss/speechdeck/issues/80))
+1. **npm dependency ranges and `--configLoader runner`.** The scaffold pinned
+   `@speechdeck/*` to `"0.0.0"`, which does not exist, so `pnpm install` 404'd. The deps
+   are now the npm packages at `^0.0.2` (SpeechDeck no longer publishes to JSR). The npm
+   `@speechdeck/vite` ships raw `.ts`, and Node will not strip types under `node_modules`,
+   so a plain `vite` fails to load `vite.config.ts`. Every Vite script passes
+   `--configLoader runner`, which lets Vite transpile the plugin itself.
+   ([#80](https://github.com/MichaelBuss/speechdeck/issues/80),
+   [#104](https://github.com/MichaelBuss/speechdeck/issues/104))
 
 2. **A `style.css` alias in `vite.config.ts`.** `@speechdeck/solid` ships `src/style.css`
    but does not export the subpath, so the `import "@speechdeck/solid/style.css"` the
